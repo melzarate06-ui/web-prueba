@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ternupop - Paleteria</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1><i class="fas fa-ice-cream"></i> Ternu - pop</h1>
+                <p>Cada paleta es un viaje de sabor que no te puedes perder!</p>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#" id="btn-menu"><i class="fas fa-utensils"></i> Menú</a></li>
+                <li><a href="#" id="btn-cliente"><i class="fas fa-user"></i> Mi Cuenta</a></li>
+                <li>
+                    <a href="#" id="btn-carrito" class="carrito-link">
+                        <span class="carrito-icon"><i class="fas fa-shopping-cart"></i></span>
+                        Carrito (<span id="cart-count">0</span>)
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Página de Menú -->
+        <section id="pagina-menu" class="pagina activa">
+            <div class="container">
+                <h2><i class="fas fa-store"></i> Nuestras Paletas</h2>
+                <img src="IMG/Fresa.jpg" alt="Una paleta de fresa" class="producto-imagen" id="1">
+                <img src="IMG/Nuez.jpg" alt="Una paleta de nuez" class="producto-imagen">
+                
+                <div class="promociones">
+                    <h3><i class="fas fa-tag"></i> Promociones y Combos</h3>
+                    <div class="promo-grid">
+                        <div class="promo-card">
+                            <h4><i class="fas fa-gift"></i> Lunes 2x1</h4>
+                            <p>En paletas de fruta</p>
+                            <p class="nota">(Sabor a tu eleccion)</p>
+                        </div>
+                        <div class="promo-card">
+                            <h4><i class="fas fa-users"></i> Combo familiar</h4>
+                            <p>10 paletas surtidas a precio especial</p>
+                            <p class="nota">(Sabor a tu eleccion)</p>
+                        </div>
+                    </div>
+                    <div class="promo-temporada">
+                        <p><i class="fas fa-calendar-alt"></i> Promoción de temporada</p>
+                        <p>Paletas de sandia en verano</p>
+                        <p class="mexico"><i class="fas fa-flag"></i> México</p>
+                    </div>
+                </div>
+
+                <div class="productos">
+                    <h3><i class="fas fa-star"></i> Nuestros Sabores</h3>
+                    <div class="productos-grid" id="productos-lista">
+                        <!-- Los productos se cargarán dinámicamente -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Página de Cliente -->
+        <section id="pagina-cliente" class="pagina">
+            <div class="container">
+                <div class="perfil-cliente">
+                    <h2><i class="fas fa-address-card"></i> Información del Cliente</h2>
+                    <div class="cliente-info">
+                        <h3><i class="fas fa-user-circle"></i> Daniel Herrera</h3>
+                        <p><i class="fas fa-envelope"></i> <strong>Email:</strong> Daniel.hrra@gmail.com</p>
+                        <p><i class="fas fa-phone"></i> <strong>Teléfono:</strong> 55-1234-3232</p>
+                        <p><i class="fas fa-map-marker-alt"></i> <strong>Dirección:</strong> Calle Mango #25</p>
+                        <p><i class="fas fa-shopping-bag"></i> <strong>Último pedido:</strong> 12 paletas de fresa</p>
+                    </div>
+
+                    <div class="historial">
+                        <h3><i class="fas fa-history"></i> Historial de Pedidos</h3>
+                        <div class="pedido-item">
+                            <p><i class="fas fa-receipt"></i> <strong>#124</strong> - 20 paletas surtidas</p>
+                            <span class="fecha">10/09/2025</span>
+                        </div>
+                        <div class="pedido-item">
+                            <p><i class="fas fa-receipt"></i> <strong>#132</strong> - 12 paletas de fresa</p>
+                            <span class="fecha">14/09/2025</span>
+                        </div>
+                        <div class="pedido-item">
+                            <p><i class="fas fa-receipt"></i> <strong>#118</strong> - 30 paletas surtidas</p>
+                            <span class="fecha">05/09/2025</span>
+                        </div>
+                    </div>
+
+                    <div class="beneficios">
+                        <h3><i class="fas fa-crown"></i> Beneficios</h3>
+                        <div class="beneficio-item">
+                            <input type="checkbox" id="beneficio1" disabled>
+                            <label for="beneficio1">10% de descuento en +20 paletas</label>
+                        </div>
+                        <div class="beneficio-item">
+                            <input type="checkbox" id="beneficio2" checked disabled>
+                            <label for="beneficio2">Cupón de regalo por cada 5 compras</label>
+                        </div>
+                        <div class="beneficio-item">
+                            <input type="checkbox" id="beneficio3" disabled>
+                            <label for="beneficio3">Acceso a nuevos sabores exclusivos</label>
+                        </div>
+                    </div>
+
+                    <div class="estadisticas">
+                        <h3><i class="fas fa-chart-line"></i> Estadísticas de Ventas</h3>
+                        <div class="stats-grid">
+                            <div class="stat-item">
+                                <h4><i class="fas fa-money-bill-wave"></i> Ingresos totales</h4>
+                                <p>$15,300</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4><i class="fas fa-chart-pie"></i> Ventas totales</h4>
+                                <p>77 piezas</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4><i class="fas fa-trophy"></i> Producto más vendido</h4>
+                                <p>FRESA ▼</p>
+                            </div>
+                            <div class="stat-item">
+                                <h4><i class="fas fa-medal"></i> Producto más vendido</h4>
+                                <p>COCO ▼</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pedidos-recientes">
+                        <h3><i class="fas fa-clock"></i> Pedidos más recientes</h3>
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Sabor</th>
+                                    <th>Fecha</th>
+                                    <th>Estado</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><i class="fas fa-ice-cream" style="color: #ce5a5a;"></i> Fresa</td>
+                                    <td>20/09/2025</td>
+                                    <td><span class="estado completado">Completado</span></td>
+                                </tr>
+                                <tr>
+                                    <td><i class="fas fa-ice-cream" style="color: #ffd93d;"></i> Mango</td>
+                                    <td>13/09/2025</td>
+                                    <td><span class="estado completado">Completado</span></td>
+                                </tr>
+                                <tr>
+                                    <td><i class="fas fa-ice-cream" style="color: #693d13;"></i> Nuez</td>
+                                    <td>17/09/2025</td>
+                                    <td><span class="estado productivo">Productivo</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Página del Carrito -->
+        <section id="pagina-carrito" class="pagina">
+            <div class="container">
+                <h2><i class="fas fa-shopping-cart"></i> Tu Carrito de Compras</h2>
+                <div class="carrito-items" id="carrito-items">
+                    <!-- Los items del carrito se cargarán dinámicamente -->
+                </div>
+                <div class="carrito-total">
+                    <h3>Total: $<span id="carrito-total">0</span></h3>
+                    <button id="btn-comprar" class="btn-comprar">
+                        <i class="fas fa-credit-card"></i> Realizar Pedido
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Elemento flotante para animación -->
+    <div id="floating-item" class="floating-item"></div>
+
+    <footer>
+        <p><i class="fas fa-copyright"></i> 2025 Ternupop - Paleteria</p>
+        <p class="footer-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-whatsapp"></i></a>
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
